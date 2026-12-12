@@ -376,8 +376,8 @@ export const portfolioData: PortfolioData = {
       period: "Oct 2026 - Present",
       type: "research",
       highlights: [
-        "Implemented the GreedyGD time-series deduplication algorithm across multi-channel vehicular telemetry streams, achieving a 499x data reduction on 143k records with 11.9x accelerated downstream clustering",
-        "Engineered a real-time gravity-isolation filter on 6-DoF inertial telemetry for dynamic braking and road event detection; built a multithreaded edge streaming service with live HUD, offline caching, and automated cloud sync"
+        "Implemented GreedyGD time-series deduplication on vehicular telemetry, achieving 499x data reduction on 143k records",
+        "Built a real-time gravity-isolation filter for braking and road event detection with a multithreaded edge streaming service"
       ]
     },
     {
