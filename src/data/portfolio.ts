@@ -387,9 +387,9 @@ export const portfolioData: PortfolioData = {
       period: "May 2026 - Aug 2026",
       type: "research",
       highlights: [
-        "Integrated BAE Systems/A123 LiFePO4 battery modules (736 Wh, 40V, 96-cell) with a Raspberry Pi monitoring system by reverse-engineering a proprietary 5V TTL UART protocol from 2008-era documentation",
-        "Developed a full-stack BMS monitoring system comprising a Python serial communication library, Flask REST API, and a real-time web dashboard with time-series charts, per-module filtering, and historical data logging",
-        "Implemented multi-module daisy-chain addressing and wired-OR RX bus to poll 3 battery modules simultaneously with CRC-8 validated packets"
+        "Reverse-engineered a proprietary UART protocol to interface LiFePO4 battery modules with a Raspberry Pi monitor",
+        "Built a full-stack BMS dashboard with Python serial comms, Flask API, and real-time time-series charts",
+        "Implemented multi-module daisy-chain polling with CRC-8 validation across 3 battery modules"
       ]
     },
     {
@@ -399,9 +399,9 @@ export const portfolioData: PortfolioData = {
       period: "Sept 2025 - May 2026",
       type: "industry",
       highlights: [
-        "Delivered real-time AV technical support during lectures, academic meetings, and large-scale university events, maintaining near-zero downtime for 100+ faculty and students",
-        "Assisted network and server engineers with LAN administration, fault diagnosis, and data-centre operations, gaining enterprise-level exposure to IT infrastructure",
-        "Resolved end-user hardware and software incidents, improving IT ticket closure rate and user satisfaction"
+        "Provided AV and network support for lectures, meetings, and events, maintaining near-zero downtime",
+        "Assisted with LAN administration, fault diagnosis, and data-centre operations",
+        "Resolved hardware and software incidents, improving IT ticket closure rate"
       ]
     },
     {
@@ -411,9 +411,9 @@ export const portfolioData: PortfolioData = {
       period: "Sept 2024 - May 2025",
       type: "teaching",
       highlights: [
-        "Organised and delivered laboratory sessions and tutorials for undergraduate engineering courses, directly supporting improved student performance",
-        "Provided AV and classroom technical support to faculty, ensuring seamless course delivery",
-        "Collaborated with course instructors to identify academic and behavioural challenges and propose targeted interventions"
+        "Led lab sessions and tutorials for undergraduate engineering courses",
+        "Provided AV and classroom technical support to faculty",
+        "Collaborated with instructors to identify student challenges and propose interventions"
       ]
     },
     {
@@ -423,9 +423,9 @@ export const portfolioData: PortfolioData = {
       period: "July 2023 - Aug 2023",
       type: "industry",
       highlights: [
-        "Executed service-drop installations and electricity meter deployments for 500+ customers, expanding grid access across northern Ghana",
-        "Conducted on-site customer education on safe meter operation, improving adoption and reducing support calls",
-        "Verified monthly billing data against meter-reader records to ensure billing accuracy and reduce revenue leakage"
+        "Installed service-drops and electricity meters for 500+ customers across northern Ghana",
+        "Educated customers on safe meter operation, reducing support calls",
+        "Verified billing data against meter-reader records to ensure accuracy"
       ]
     },
     {
@@ -435,8 +435,8 @@ export const portfolioData: PortfolioData = {
       period: "July 2022 - Aug 2022",
       type: "research",
       highlights: [
-        "Designed and populated a performance database for 20+ low-cost private schools, enabling data-driven benchmarking",
-        "Analysed school administration, management, and operations; produced structured reports with actionable improvement recommendations"
+        "Built a performance database for 20+ low-cost private schools, enabling data-driven benchmarking",
+        "Produced structured reports on school operations with actionable improvement recommendations"
       ]
     }
   ],
